@@ -4,7 +4,7 @@
 <export table-id="tblStdPerAtt" header-row="true">
   
   <!--Filter to export data on or after a certain date-->
-  <filter field="patDate" operator="greaterOrEqual" value="08/01/2026" />
+  <filter field="patDate" operator="greaterOrEqual" value="08/01/2023" />
 
   <!--Select fields from the period attendance table-->
   <field id="patOID" header-value="period_oid" header-source="constant" />  
