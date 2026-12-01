@@ -59,6 +59,11 @@ This git repository represents work and research done for the purpose of creatin
   - [Lifetouch student list](ExportToolXMLs/Lifetouch/LifetouchStudents.xml)
 - LSSD Lunch (In-house school lunch tracker)
   - [LSSD Lunch - student list](ExportToolXMLs/LSSDLunchProgram/LSSDLunch-Students.xml)
+- Rally Memo
+  - [Memo - Contacts](ExportToolXMLs/RallyMemo/RallyMemo-Contacts.xml) 
+  - [Memo - Schools](ExportToolXMLs/RallyMemo/RallyMemo-Schools.xml)
+  - [Memo - Students](ExportToolXMLs/RallyMemo/RallyMemo-Students.xml)
+- SchoolCash - Use Replicated Database SQL export instead.
 - SchoolMessenger
   - [SchoolMessenger Contacts - MSS top 2](ExportToolXMLs/SchoolMessenger/SchoolMessenger-Contacts-top2.xml) - Exports the top 2 contacts for students. No control of which contacts it exports, aside from priority.
   - [SchoolMessenger Contacts - MSS top 3](ExportToolXMLs/SchoolMessenger/SchoolMessenger-Contacts-top3.xml) - Exports the top 3 contacts for students. No control of which contacts it exports, aside from priority.
@@ -81,13 +86,7 @@ This git repository represents work and research done for the purpose of creatin
   - [IE-EduForms - Student Custody](ReplicatedDatabaseSQLExports/ImagineEverythingEducationForms/ieef-studencustody.sql)
   - [IE-EduForms - Students](ReplicatedDatabaseSQLExports/ImagineEverythingEducationForms/ieef-students.sql)
   - [IE-EduForms - Teachers](ReplicatedDatabaseSQLExports/ImagineEverythingEducationForms/ieef-teachers.sql)
-  
-## Downloading this repository to your computer
-Click the link below to download this entire Git repository in a zip file.
-
-https://github.com/LivingSkySchoolDivision/MySchoolSaskIntegrations/archive/master.zip
-
-# See Also
-Living Sky School Division maintains another list of SQL queries designed to be run against the MSS Replicated Database here: https://github.com/LivingSkySchoolDivision/MySchoolSaskRDSQLQueries
-
-These are more specific to Living Sky School Division's needs, and the repository contains SQL for our internal HR system as well, so we store these separately from this MSS-specific repository.
+- SchoolCash
+  - [SchoolCash - Staff](ReplicatedDatabaseSQLExports/SchoolCash/schoolcash_staff.sql)
+  - [SchoolCash - Students](ReplicatedDatabaseSQLExports/SchoolCash/schoolcash_student_registration.sql)
+  - [SchoolCash - Schedules](ReplicatedDatabaseSQLExports/SchoolCash/schoolcash_student_scheduling.sql)
